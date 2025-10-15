@@ -1,12 +1,12 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+import { Child } from '@components/child/child';
+import { themeAtom } from '@state';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [Child],
   templateUrl: './app.html',
-  styleUrl: './app.scss'
 })
 export class App {
-  protected readonly title = signal('atom-test');
+  theme = themeAtom;
 }

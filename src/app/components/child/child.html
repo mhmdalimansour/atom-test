@@ -1,0 +1,9 @@
+<br />
+<h1>Child</h1>
+<p>Theme: {{ theme() }}</p>
+@if (theme() === 'light') {
+<button (click)="setTheme('dark')">Set Dark</button>
+} @else {
+<button (click)="setTheme('light')">Set Light</button>
+}
+<app-grand-child />
